@@ -1,0 +1,32 @@
+<html>
+<head>
+    <title>Frames and Embedding Example</title>
+</head>
+
+<body>
+
+<h2 align="center">Webpage using IFrames</h2>
+
+<!-- Top Navigation Frame -->
+<iframe src="menu.html" width="100%" height="80" style="border:none;"></iframe>
+
+<!-- Left + Right Frame Layout -->
+<div style="display: flex;">
+
+    <!-- Left Frame -->
+    <iframe src="https://www.wikipedia.org" 
+            width="50%" height="400" 
+            style="border:1px solid gray;">
+    </iframe>
+
+    <!-- Right Frame (Google Map) -->
+    <iframe 
+        src="https://www.google.com/maps?q=Delhi&output=embed"
+        width="50%" height="400" 
+        style="border:1px solid gray;">
+    </iframe>
+
+</div>
+
+</body>
+</html>
